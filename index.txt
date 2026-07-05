@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fitness & Health | Transform Your Body</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fa;
+color:#333;
+line-height:1.7;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+/* Header */
+
+header{
+background:#0f172a;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:999;
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#00e676;
+}
+
+.logo span{
+color:white;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e676;
+}
+
+/* Hero */
+
+.hero{
+min-height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:80px 10%;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero h1{
+font-size:58px;
+margin-bottom:20px;
+}
+
+.hero h1 span{
+color:#00ff88;
+}
+
+.hero p{
+max-width:900px;
+margin:auto;
+font-size:20px;
+margin-bottom:35px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 40px;
+background:#00e676;
+color:#111;
+font-weight:700;
+text-decoration:none;
+border-radius:40px;
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+background:white;
+}
+
+/* Section */
+
+section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:20px;
+color:#0f172a;
+}
+
+.subtitle{
+text-align:center;
+max-width:900px;
+margin:auto;
+margin-bottom:50px;
+color:#666;
+}
+
+/* Cards */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#00b35a;
+}
+
+/* Mission */
+
+.mission{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.mission img{
+width:100%;
+border-radius:20px;
+}
+
+.mission h2{
+font-size:38px;
+margin-bottom:20px;
+color:#0f172a;
+}
+
+.mission p{
+margin-bottom:20px;
+}
+
+/* Footer */
+
+footer{
+background:#0f172a;
+padding:40px;
+text-align:center;
+color:white;
+}
+
+footer h3{
+color:#00ff88;
+margin-bottom:10px;
+}
+
+footer p{
+margin:8px 0;
+}
+
+/* Scroll Button */
+
+#topBtn{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#00e676;
+color:black;
+border:none;
+padding:15px;
+border-radius:50%;
+font-size:18px;
+cursor:pointer;
+display:none;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:17px;
+}
+
+.mission{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+Fitness<span>Health</span>
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Programs</a>
+<a href="#">Nutrition</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div>
+
+<h1>Transform Your <span>Body</span><br>Strengthen Your Mind</h1>
+
+<p>
+Your health is your greatest investment. At <b>Fitness & Health</b>,
+we believe everyone deserves a stronger, healthier, and happier life.
+Whether you're just beginning or already on your fitness journey,
+we're here to guide you with expert advice, workout plans,
+nutrition guidance, and daily motivation.
+</p>
+
+<a href="#services" class="btn">Start Your Journey</a>
+
+</div>
+
+</section>
+
+<!-- Why Choose -->
+
+<section>
+
+<h2 class="title">Why Choose Us?</h2>
+
+<p class="subtitle">
+Achieve your health and fitness goals with expert guidance,
+personalized programs, and continuous motivation.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>🏋 Professional Workouts</h3>
+<p>Scientifically designed exercise routines for beginners and advanced fitness enthusiasts.</p>
+</div>
+
+<div class="card">
+<h3>🥗 Healthy Nutrition</h3>
+<p>Customized meal plans that improve energy, recovery, and overall health.</p>
+</div>
+
+<div class="card">
+<h3>🔥 Weight Loss Programs</h3>
+<p>Burn fat efficiently while maintaining strength through proven fitness methods.</p>
+</div>
+
+<div class="card">
+<h3>💪 Muscle Gain</h3>
+<p>Structured strength training plans to build lean muscle and improve performance.</p>
+</div>
+
+<div class="card">
+<h3>❤️ Daily Motivation</h3>
+<p>Stay inspired with motivational content that keeps you focused every day.</p>
+</div>
+
+<div class="card">
+<h3>🌿 Wellness Tips</h3>
+<p>Improve sleep, reduce stress, and build lifelong healthy habits.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Mission -->
+
+<section class="mission">
+
+<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80">
+
+<div>
+
+<h2>Our Mission</h2>
+
+<p>
+Our mission is to inspire people to build healthy habits that improve
+physical fitness, mental well-being, and overall quality of life through
+consistent exercise, balanced nutrition, and positive lifestyle changes.
+</p>
+
+<p>
+We believe discipline, dedication, and consistency create lasting success.
+Every workout, every healthy meal, and every positive choice brings you
+closer to becoming your best self.
+</p>
+
+<a href="#" class="btn">Learn More</a>
+
+</div>
+
+</section>
+
+<!-- Services -->
+
+<section id="services">
+
+<h2 class="title">Our Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🏃 Personal Fitness Programs</h3>
+</div>
+
+<div class="card">
+<h3>🏋 Strength Training</h3>
+</div>
+
+<div class="card">
+<h3>⚖ Weight Loss Coaching</h3>
+</div>
+
+<div class="card">
+<h3>🥗 Nutrition Planning</h3>
+</div>
+
+<div class="card">
+<h3>🏠 Home Workout Plans</h3>
+</div>
+
+<div class="card">
+<h3>🚴 Cardio & Endurance</h3>
+</div>
+
+<div class="card">
+<h3>🧘 Yoga & Flexibility</h3>
+</div>
+
+<div class="card">
+<h3>❤️ Wellness Coaching</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<h3>Fitness & Health</h3>
+
+<p>Transform Your Body • Strengthen Your Mind • Live a Healthy Life</p>
+
+<p>
+Designed & Developed by <strong>Vinay</strong> |
+<strong>ABIT Co.</strong>
+</p>
+
+<p>© 2026 Fitness & Health. All Rights Reserved.</p>
+
+</footer>
+
+<button id="topBtn">↑</button>
+
+<script>
+
+// Scroll button
+
+const topBtn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+
+if(document.body.scrollTop>250||document.documentElement.scrollTop>250){
+
+topBtn.style.display="block";
+
+}else{
+
+topBtn.style.display="none";
+
+}
+
+};
+
+topBtn.onclick=function(){
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+};
+
+</script>
+
+</body>
+</html>

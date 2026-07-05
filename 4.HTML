@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nutrition & Healthy Living | Fitness & Health</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f7fb;
+color:#333;
+line-height:1.7;
+}
+
+/* Header */
+
+header{
+background:#0f172a;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:999;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#00e676;
+}
+
+.logo span{
+color:#fff;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e676;
+}
+
+/* Hero */
+
+.hero{
+height:60vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+max-width:850px;
+margin:auto;
+}
+
+/* Sections */
+
+section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:38px;
+color:#0f172a;
+margin-bottom:20px;
+}
+
+.subtitle{
+text-align:center;
+max-width:850px;
+margin:auto;
+margin-bottom:50px;
+color:#555;
+}
+
+/* Cards */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.4s;
+opacity:0;
+transform:translateY(40px);
+}
+
+.card.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#00b35a;
+margin-bottom:15px;
+}
+
+.card ul{
+padding-left:20px;
+}
+
+.card li{
+margin:8px 0;
+}
+
+/* Principles */
+
+.principles{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.item{
+background:#00e676;
+padding:20px;
+border-radius:15px;
+font-weight:600;
+text-align:center;
+transition:.3s;
+}
+
+.item:hover{
+transform:scale(1.05);
+}
+
+/* CTA */
+
+.cta{
+background:#0f172a;
+color:#fff;
+text-align:center;
+padding:60px 20px;
+}
+
+.cta h2{
+margin-bottom:20px;
+font-size:36px;
+}
+
+.cta button{
+padding:15px 35px;
+font-size:18px;
+font-weight:600;
+border:none;
+background:#00e676;
+border-radius:30px;
+cursor:pointer;
+transition:.3s;
+}
+
+.cta button:hover{
+background:#fff;
+}
+
+/* Footer */
+
+footer{
+background:#07111f;
+color:#fff;
+text-align:center;
+padding:35px;
+}
+
+footer h3{
+color:#00ff88;
+margin-bottom:10px;
+}
+
+/* Scroll Button */
+
+#topBtn{
+position:fixed;
+right:20px;
+bottom:20px;
+padding:14px 16px;
+border:none;
+background:#00e676;
+border-radius:50%;
+cursor:pointer;
+display:none;
+font-size:18px;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Fitness<span>Health</span></div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="programs.html">Programs</a>
+<a href="#">Nutrition</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div>
+
+<h1>Healthy Nutrition</h1>
+
+<p>
+Eat Smart, Live Strong. Proper nutrition fuels your body, supports recovery,
+boosts energy, and helps you achieve your fitness goals faster.
+</p>
+
+</div>
+
+</section>
+
+<!-- Healthy Eating -->
+
+<section>
+
+<h2 class="title">Healthy Eating Principles</h2>
+
+<p class="subtitle">
+Choose foods that nourish your body and provide lasting energy for an active lifestyle.
+</p>
+
+<div class="principles">
+
+<div class="item">🥗 Fresh Foods</div>
+<div class="item">🌿 Natural Ingredients</div>
+<div class="item">💪 Nutrient-Rich Meals</div>
+<div class="item">🍗 High Protein</div>
+<div class="item">🌾 High Fiber</div>
+<div class="item">🚫 Low Processed Sugar</div>
+
+</div>
+
+</section>
+
+<!-- Nutrients -->
+
+<section>
+
+<h2 class="title">Essential Nutrients</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🍳 Protein</h3>
+<p>Builds and repairs muscles after workouts.</p>
+<ul>
+<li>Eggs</li>
+<li>Chicken</li>
+<li>Fish</li>
+<li>Paneer</li>
+<li>Lentils</li>
+<li>Beans</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🍚 Carbohydrates</h3>
+<p>Provide energy for daily activities and exercise.</p>
+<ul>
+<li>Oats</li>
+<li>Brown Rice</li>
+<li>Sweet Potatoes</li>
+<li>Fruits</li>
+<li>Whole Grains</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🥑 Healthy Fats</h3>
+<p>Support brain function and hormone production.</p>
+<ul>
+<li>Nuts</li>
+<li>Seeds</li>
+<li>Avocados</li>
+<li>Olive Oil</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🥦 Vitamins & Minerals</h3>
+<p>Strengthen immunity and overall health.</p>
+<ul>
+<li>Green Vegetables</li>
+<li>Fresh Fruits</li>
+<li>Dairy Products</li>
+<li>Whole Foods</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>💧 Hydration</h3>
+<p>Drink 2.5–4 liters of water daily.</p>
+<ul>
+<li>Better Digestion</li>
+<li>Improved Performance</li>
+<li>Healthy Skin</li>
+<li>Faster Recovery</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🌟 Healthy Lifestyle Tips</h3>
+<ul>
+<li>Eat Breakfast Daily</li>
+<li>Avoid Junk Food</li>
+<li>Sleep 7–8 Hours</li>
+<li>Exercise Regularly</li>
+<li>Manage Stress</li>
+<li>Stay Hydrated</li>
+<li>Limit Sugary Drinks</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+<h2>Fuel Your Body. Transform Your Life.</h2>
+
+<p style="margin-bottom:30px;">
+Healthy eating combined with regular exercise creates a stronger,
+healthier, and happier you.
+</p>
+
+<button onclick="showMessage()">Start Healthy Today</button>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<h3>Fitness & Health</h3>
+
+<p>Eat Healthy • Train Smart • Live Better</p>
+
+<p><strong>Designed & Developed by Vinay | ABIT Co.</strong></p>
+
+<p>© 2026 Fitness & Health. All Rights Reserved.</p>
+
+</footer>
+
+<button id="topBtn">⬆</button>
+
+<script>
+
+// Button Message
+function showMessage(){
+alert("🥗 Great Choice! Healthy nutrition is the foundation of a strong body and a healthy life.");
+}
+
+// Card Animation
+const cards=document.querySelectorAll(".card");
+
+function reveal(){
+cards.forEach(card=>{
+const top=card.getBoundingClientRect().top;
+if(top<window.innerHeight-80){
+card.classList.add("show");
+}
+});
+}
+
+window.addEventListener("scroll",reveal);
+reveal();
+
+// Scroll To Top
+const btn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+
+if(document.documentElement.scrollTop>300){
+btn.style.display="block";
+}else{
+btn.style.display="none";
+}
+
+}
+
+btn.onclick=function(){
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+</body>
+</html>

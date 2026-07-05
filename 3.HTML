@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fitness Programs | Fitness & Health</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f7fb;
+color:#333;
+line-height:1.6;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+/* Header */
+
+header{
+background:#0f172a;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#00e676;
+}
+
+.logo span{
+color:#fff;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e676;
+}
+
+/* Hero */
+
+.hero{
+height:60vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:850px;
+font-size:18px;
+}
+
+/* Sections */
+
+section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:38px;
+margin-bottom:20px;
+color:#0f172a;
+}
+
+.subtitle{
+text-align:center;
+max-width:850px;
+margin:auto;
+margin-bottom:50px;
+color:#555;
+}
+
+/* Program Cards */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.4s;
+opacity:0;
+transform:translateY(40px);
+}
+
+.card.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#00b35a;
+margin-bottom:15px;
+}
+
+.card ul{
+padding-left:20px;
+}
+
+.card li{
+margin:8px 0;
+}
+
+/* Weekly Schedule */
+
+.schedule{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.day{
+background:#00e676;
+padding:20px;
+border-radius:15px;
+text-align:center;
+font-weight:600;
+color:#111;
+transition:.3s;
+}
+
+.day:hover{
+transform:scale(1.05);
+}
+
+/* Button */
+
+.btn{
+display:inline-block;
+margin-top:40px;
+padding:15px 35px;
+background:#00e676;
+color:#111;
+text-decoration:none;
+font-weight:700;
+border-radius:40px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#0f172a;
+color:white;
+}
+
+/* Footer */
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:40px;
+margin-top:50px;
+}
+
+footer h3{
+color:#00ff88;
+margin-bottom:10px;
+}
+
+/* Scroll Button */
+
+#topBtn{
+position:fixed;
+bottom:20px;
+right:20px;
+padding:14px 16px;
+border:none;
+border-radius:50%;
+background:#00e676;
+cursor:pointer;
+font-size:18px;
+display:none;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Fitness<span>Health</span></div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="#">Programs</a>
+<a href="#">Nutrition</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div>
+
+<h1>Our Fitness Programs</h1>
+
+<p>
+Find the perfect fitness program that matches your goals,
+experience level, and lifestyle. Build strength, lose weight,
+improve flexibility, and stay healthy.
+</p>
+
+</div>
+
+</section>
+
+<!-- Programs -->
+
+<section>
+
+<h2 class="title">Choose Your Program</h2>
+
+<p class="subtitle">
+Everyone has different fitness goals. Select the program that best suits your journey toward a healthier lifestyle.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>🔥 Weight Loss Program</h3>
+<p>Designed to burn calories, improve metabolism, and reduce body fat.</p>
+<ul>
+<li>Cardio Workouts</li>
+<li>HIIT Training</li>
+<li>Fat-Burning Exercises</li>
+<li>Nutrition Guidance</li>
+<li>Weekly Progress Tracking</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>💪 Muscle Building Program</h3>
+<p>Increase muscle strength, endurance, and lean muscle mass.</p>
+<ul>
+<li>Strength Training</li>
+<li>Progressive Overload</li>
+<li>Compound Exercises</li>
+<li>Protein Nutrition Plan</li>
+<li>Recovery Planning</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🏠 Home Workout Program</h3>
+<p>Stay fit without going to the gym.</p>
+<ul>
+<li>Bodyweight Exercises</li>
+<li>Resistance Band Workouts</li>
+<li>Mobility Training</li>
+<li>Core Strengthening</li>
+<li>Beginner Friendly Routine</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🧘 Yoga & Flexibility</h3>
+<p>Improve mobility, posture, and relaxation.</p>
+<ul>
+<li>Better Flexibility</li>
+<li>Reduced Stress</li>
+<li>Improved Breathing</li>
+<li>Enhanced Balance</li>
+<li>Mental Calmness</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🏃 Cardio Fitness</h3>
+<p>Improve endurance and cardiovascular health.</p>
+<ul>
+<li>Running</li>
+<li>Walking</li>
+<li>Cycling</li>
+<li>Jump Rope</li>
+<li>Swimming</li>
+<li>Aerobic Exercises</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>⭐ Personal Coaching</h3>
+<p>Customized fitness plans created according to your goals.</p>
+<ul>
+<li>Goal Tracking</li>
+<li>Fitness Assessment</li>
+<li>Lifestyle Guidance</li>
+<li>Diet Suggestions</li>
+<li>Motivation Support</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<!-- Weekly Schedule -->
+
+<section>
+
+<h2 class="title">Weekly Workout Schedule</h2>
+
+<div class="schedule">
+
+<div class="day">Monday<br><small>Chest & Triceps</small></div>
+
+<div class="day">Tuesday<br><small>Back & Biceps</small></div>
+
+<div class="day">Wednesday<br><small>Legs</small></div>
+
+<div class="day">Thursday<br><small>Shoulders</small></div>
+
+<div class="day">Friday<br><small>Full Body Workout</small></div>
+
+<div class="day">Saturday<br><small>Cardio & Core</small></div>
+
+<div class="day">Sunday<br><small>Active Recovery</small></div>
+
+</div>
+
+<div style="text-align:center;">
+<a href="#" class="btn">Join Our Program</a>
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<h3>Fitness & Health</h3>
+
+<p>Train Hard • Stay Healthy • Live Better</p>
+
+<p><strong>Designed & Developed by Vinay | ABIT Co.</strong></p>
+
+<p>© 2026 Fitness & Health. All Rights Reserved.</p>
+
+</footer>
+
+<button id="topBtn">⬆</button>
+
+<script>
+
+// Scroll Animation
+const cards=document.querySelectorAll(".card");
+
+function revealCards(){
+cards.forEach(card=>{
+const top=card.getBoundingClientRect().top;
+if(top<window.innerHeight-80){
+card.classList.add("show");
+}
+});
+}
+
+window.addEventListener("scroll",revealCards);
+revealCards();
+
+// Scroll to Top Button
+const topBtn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+if(document.documentElement.scrollTop>300){
+topBtn.style.display="block";
+}else{
+topBtn.style.display="none";
+}
+}
+
+topBtn.onclick=function(){
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+}
+
+</script>
+
+</body>
+</html>
